@@ -26,9 +26,9 @@
     {
       "name": "eng-skills",
       "source": { "source": "github", "repo": "MrBogomips/eng-skills" },
-      "description": "Skills and agents for engineering work, technical writing first: doc comments, API references, error messages, manuals and release notes written for the audience each text reaches, with requirement IDs kept out of published text and traceability kept in implementation comments; a leak scanner, a writer agent and an independent reviewer agent.",
+      "description": "Skills and agents for engineering work: technical writing for the audience each text reaches, documentation impact checks, architecture decision records, CI/CD pipelines measured on real runs, and domain-driven design from bounded contexts to aggregates; independent reviewer agents for documentation, ADR registers and domain models.",
       "category": "development",
-      "tags": ["technical-writing", "documentation", "api-docs", "traceability", "diagrams", "review"]
+      "tags": ["technical-writing", "documentation", "adr", "ci-cd", "ddd", "architecture", "review"]
     },
     {
       "name": "harness-maker",
