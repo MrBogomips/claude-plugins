@@ -31,6 +31,13 @@
       "tags": ["technical-writing", "documentation", "adr", "ci-cd", "ddd", "architecture", "review"]
     },
     {
+      "name": "filierai",
+      "source": { "source": "github", "repo": "MrBogomips/filierai" },
+      "description": "Designs and maintains the engineering harness of a software project: the plugin that sets up and keeps up to date the skills, agents and checks a project works with. Depends on eng-skills.",
+      "category": "development",
+      "tags": ["harness", "engineering", "agents", "skills", "architecture"]
+    },
+    {
       "name": "harness-maker",
       "source": { "source": "github", "repo": "MrBogomips/harness-maker" },
       "description": "Stand up, assess, and maintain an agentic harness in an existing repo: generate project-specific agent teams and the skills they use, assess how effectively they are used, advise on spec-driven development systems, agent-suited issue trackers and a domain-fitting visual stack, check the machine for the tools a harness needs, and file tool-improvement feedback upstream.",
