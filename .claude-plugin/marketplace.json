@@ -82,7 +82,7 @@
     {
       "name": "session-hub",
       "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/agent-orchestration.git", "path": "session-hub" },
-      "description": "Coordinates a master session in a hub of repositories and the child sessions it starts, one per repository: a written scope enforced by a fail-closed hook, master-only messages, routing of out-of-scope requests, and a record of the children kept outside the hub. Successor of spawn-session.",
+      "description": "Coordinates a master session in a hub of repositories and the child sessions it starts and controls, one per repository: master/child mode held by prompt (children follow the master's instructions within their task), messages routed to the master even after a rename, routing of out-of-scope requests, and a record of the children kept outside the hub. Successor of spawn-session.",
       "category": "development",
       "tags": ["sessions", "orchestration", "multi-repo", "hub", "scope"]
     },
