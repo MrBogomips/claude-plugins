@@ -32,7 +32,9 @@ rm -rf "$CLAUDE_CONFIG_DIR"
 - **Sources:** `{"source": "github", "repo": "MrBogomips/<repo>"}` for a plugin at a repo root;
   `git-subdir` with `url` and `path` for a plugin in a subfolder (e.g. the plugins of
   `MrBogomips/claude-code`). Use `ref`/`sha` only for a temporary test against an unmerged
-  branch, and remove it before committing.
+  branch, and remove it before committing. Standing exception: a plugin whose repository
+  publishes its built tree on a release branch is listed with that `ref` (`askstage`:
+  `release`).
 - **Only installable, public repos.** A GitHub source works only if the repo, as committed,
   holds everything the plugin needs at runtime, and only for users with git access to it.
 - Plugin names must not start with `claude-`, `anthropic-`, `anthropics-`, `cc-plugin-`.
@@ -51,8 +53,6 @@ Installations cannot be moved between marketplaces (`renames` works only within 
 marketplace): users must uninstall from the old marketplace and reinstall from `mrbogomips`.
 
 Not listed yet, and why:
-- `askboard`: its `dist/` is gitignored, so a GitHub source would install without the built
-  server.
 - `aios`: private repo. `everything-claude-code`: a fork, never listed.
 
 ## Conventions

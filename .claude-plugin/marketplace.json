@@ -73,6 +73,13 @@
       "tags": ["project-management", "scrum", "kanban", "risk", "status-report", "jira", "github"]
     },
     {
+      "name": "askstage",
+      "source": { "source": "github", "repo": "MrBogomips/askstage", "ref": "release" },
+      "description": "Lets the agent ask its questions on a local board in the browser: it writes each question's interface as an HTML page shown in a sandboxed frame and gets the answers back as JSON while it keeps working; the board has a chat with the agent. Needs Node 24.22.1 or later.",
+      "category": "productivity",
+      "tags": ["questions", "board", "interactive", "browser", "ask", "chat"]
+    },
+    {
       "name": "skill-maker",
       "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/skills.git", "path": "skill-maker" },
       "description": "Opinionated tools for producing quality skills and plugins — first skill: inventories, checks and drafts the public README of a plugin and of each skill it ships against a fixed section contract, with an independent fact reviewer and a final validation script.",
