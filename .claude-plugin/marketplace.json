@@ -38,6 +38,27 @@
       "tags": ["harness", "engineering", "agents", "skills", "architecture"]
     },
     {
+      "name": "sec-skills",
+      "source": { "source": "github", "repo": "MrBogomips/sec-skills" },
+      "description": "Skills for technical security decisions: access control, data protection, supply chain.",
+      "category": "development",
+      "tags": ["security", "access-control", "data-protection", "supply-chain"]
+    },
+    {
+      "name": "ops-skills",
+      "source": { "source": "github", "repo": "MrBogomips/ops-skills" },
+      "description": "Skills for platform and operations work: delivery pipelines, observability, environments, resilience.",
+      "category": "development",
+      "tags": ["operations", "platform", "pipelines", "observability", "resilience"]
+    },
+    {
+      "name": "ui-skills",
+      "source": { "source": "github", "repo": "MrBogomips/ui-skills" },
+      "description": "Skills for the frontend flow: design tokens, UI kit, features, prototypes and checks, on React, TypeScript, Storybook and Playwright.",
+      "category": "development",
+      "tags": ["frontend", "design-tokens", "storybook", "ui-kit", "accessibility"]
+    },
+    {
       "name": "harness-maker",
       "source": { "source": "github", "repo": "MrBogomips/harness-maker" },
       "description": "Stand up, assess, and maintain an agentic harness in an existing repo: generate project-specific agent teams and the skills they use, assess how effectively they are used, advise on spec-driven development systems, agent-suited issue trackers and a domain-fitting visual stack, check the machine for the tools a harness needs, and file tool-improvement feedback upstream.",
