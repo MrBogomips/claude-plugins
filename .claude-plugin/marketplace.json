@@ -25,7 +25,7 @@
     },
     {
       "name": "eng-skills",
-      "source": { "source": "github", "repo": "MrBogomips/eng-skills" },
+      "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/eng-skills.git", "path": "plugins/eng-skills" },
       "description": "Skills and agents for engineering work: technical writing for the audience each text reaches, documentation impact checks, architecture decision records, CI/CD pipelines measured on real runs, and domain-driven design from bounded contexts to aggregates; independent reviewer agents for documentation, ADR registers and domain models.",
       "category": "development",
       "tags": ["technical-writing", "documentation", "adr", "ci-cd", "ddd", "architecture", "review"]
@@ -39,21 +39,21 @@
     },
     {
       "name": "sec-skills",
-      "source": { "source": "github", "repo": "MrBogomips/sec-skills" },
+      "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/eng-skills.git", "path": "plugins/sec-skills" },
       "description": "Skills for technical security decisions: access control, data protection, supply chain.",
       "category": "development",
       "tags": ["security", "access-control", "data-protection", "supply-chain"]
     },
     {
       "name": "ops-skills",
-      "source": { "source": "github", "repo": "MrBogomips/ops-skills" },
+      "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/eng-skills.git", "path": "plugins/ops-skills" },
       "description": "Skills for platform and operations work: delivery pipelines, observability, environments, resilience.",
       "category": "development",
       "tags": ["operations", "platform", "pipelines", "observability", "resilience"]
     },
     {
       "name": "ui-skills",
-      "source": { "source": "github", "repo": "MrBogomips/ui-skills" },
+      "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/eng-skills.git", "path": "plugins/ui-skills" },
       "description": "Skills for the frontend flow: design tokens, UI kit, features, prototypes and checks, on React, TypeScript, Storybook and Playwright.",
       "category": "development",
       "tags": ["frontend", "design-tokens", "storybook", "ui-kit", "accessibility"]
