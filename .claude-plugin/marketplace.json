@@ -80,13 +80,6 @@
       "tags": ["writing", "voice", "tone", "style", "lexicon", "personalization"]
     },
     {
-      "name": "pm-artifacts",
-      "source": { "source": "github", "repo": "MrBogomips/pm-artifacts" },
-      "description": "Decision boards for project managers as self-contained pages: an agile board with sprints and capacity, epics, roadmap, progress with release fit and people allocation, with the findings to decide on; editable and saved in place when published as an artifact.",
-      "category": "productivity",
-      "tags": ["project-management", "agile", "board", "roadmap", "allocation", "artifacts"]
-    },
-    {
       "name": "pm-skills",
       "source": { "source": "github", "repo": "MrBogomips/pm-skills" },
       "description": "Project management skills, optimized for software: small validated registers in the project (configuration, tools, team, capacity, stakeholders, risks, decisions, changes, schedule, budget), status reports, minutes, Scrum events, roadmap, flow metrics, forecasts, release plans, estimates, critical path and earned value, with agents and hooks.",
