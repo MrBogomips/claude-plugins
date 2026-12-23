@@ -17,11 +17,11 @@
       "tags": ["handoff", "definition-of-done", "agents-md", "codex", "gemini", "research", "image-generation"]
     },
     {
-      "name": "eng-artifacts",
-      "source": { "source": "github", "repo": "MrBogomips/eng-artifacts" },
-      "description": "Skills for the optimized production of software engineering artifacts (entity relationship diagrams first) as self-contained pages with one shared visual language, a light/dark toggle and replaceable themes.",
+      "name": "artifacts",
+      "source": { "source": "github", "repo": "MrBogomips/artifacts" },
+      "description": "Software engineering and project artifacts as self-contained pages with one shared visual language: entity relationship diagrams, thirteen UML diagram types and an agile planning board. Each page has a light/dark toggle and replaceable themes, and can be reviewed on an AskStage board.",
       "category": "development",
-      "tags": ["software-engineering", "diagram", "erd", "theme"]
+      "tags": ["software-engineering", "project-management", "diagram", "uml", "erd", "agile-board", "theme"]
     },
     {
       "name": "eng-skills",
