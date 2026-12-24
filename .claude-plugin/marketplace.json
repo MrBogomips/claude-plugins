@@ -18,7 +18,7 @@
     },
     {
       "name": "artifacts",
-      "source": { "source": "github", "repo": "MrBogomips/artifacts" },
+      "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/artifacts.git", "path": "plugins/artifacts" },
       "description": "Software engineering and project artifacts as self-contained pages with one shared visual language: entity relationship diagrams, thirteen UML diagram types, an agile planning board, a roadmap whose bars move by hand, a Gantt with the critical path, a risk board and a status report. Each page has a light/dark toggle and replaceable themes, and can be reviewed on an AskStage board.",
       "category": "development",
       "tags": ["software-engineering", "project-management", "diagram", "uml", "erd", "agile-board", "roadmap", "gantt", "risk-board", "status-report", "theme"]
