@@ -26,9 +26,9 @@
     {
       "name": "eng-skills",
       "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/eng-skills.git", "path": "plugins/eng-skills" },
-      "description": "Skills and agents for engineering work: technical writing for the audience each text reaches, documentation impact checks, architecture decision records, CI/CD pipelines measured on real runs, and domain-driven design from bounded contexts to aggregates; independent reviewer agents for documentation, ADR registers and domain models.",
+      "description": "Skills and agents for engineering work: technical writing and documentation impact checks, architecture decision records, design of APIs, integrations and persistence, safe migrations, codebase conventions, legacy code, testing strategy, design simplification, domain knowledge, domain-driven design, clean architecture and CI/CD pipelines, with independent reviewer agents.",
       "category": "development",
-      "tags": ["technical-writing", "documentation", "adr", "ci-cd", "ddd", "architecture", "review"]
+      "tags": ["technical-writing", "documentation", "adr", "api-design", "testing", "legacy-code", "ddd", "architecture", "ci-cd", "review"]
     },
     {
       "name": "filierai",
@@ -40,21 +40,21 @@
     {
       "name": "sec-skills",
       "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/eng-skills.git", "path": "plugins/sec-skills" },
-      "description": "Skills for technical security decisions: access control, data protection, supply chain.",
+      "description": "Skills and a reviewer agent for technical security decisions: access control, data protection, threat modeling, supply chain.",
       "category": "development",
-      "tags": ["security", "access-control", "data-protection", "supply-chain"]
+      "tags": ["security", "access-control", "data-protection", "threat-modeling", "supply-chain"]
     },
     {
       "name": "ops-skills",
       "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/eng-skills.git", "path": "plugins/ops-skills" },
-      "description": "Skills for platform and operations work: delivery pipelines, observability, environments, resilience.",
+      "description": "Skills and a reviewer agent for platform and operations work: delivery pipelines and branches, observability, environments, resilience, release rollout, incident readiness, performance.",
       "category": "development",
-      "tags": ["operations", "platform", "pipelines", "observability", "resilience"]
+      "tags": ["operations", "platform", "pipelines", "observability", "resilience", "rollout", "incidents", "performance"]
     },
     {
       "name": "ui-skills",
       "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/eng-skills.git", "path": "plugins/ui-skills" },
-      "description": "Skills for the frontend flow: design tokens, UI kit, features, prototypes and checks, on React, TypeScript, Storybook and Playwright.",
+      "description": "Skills and a reviewer agent for the frontend flow: design tokens, UI kit, features, prototypes and checks, on React, TypeScript, Storybook and Playwright.",
       "category": "development",
       "tags": ["frontend", "design-tokens", "storybook", "ui-kit", "accessibility"]
     },
