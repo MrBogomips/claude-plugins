@@ -11,7 +11,7 @@
   "plugins": [
     {
       "name": "skills",
-      "source": { "source": "github", "repo": "MrBogomips/skills" },
+      "source": { "source": "url", "url": "https://github.com/MrBogomips/skills.git" },
       "description": "General-purpose agent skills: handoff, done, pause, tldr, the AGENTS.md family, Gemini web research, image generation.",
       "category": "productivity",
       "tags": ["handoff", "definition-of-done", "agents-md", "codex", "gemini", "research", "image-generation"]
@@ -32,7 +32,7 @@
     },
     {
       "name": "filierai",
-      "source": { "source": "github", "repo": "MrBogomips/filierai" },
+      "source": { "source": "url", "url": "https://github.com/MrBogomips/filierai.git" },
       "description": "Designs and maintains the engineering harness of a software project: the plugin that sets up and keeps up to date the skills, agents and checks a project works with. Depends on eng-skills.",
       "category": "development",
       "tags": ["harness", "engineering", "agents", "skills", "architecture"]
@@ -60,7 +60,7 @@
     },
     {
       "name": "harness-maker",
-      "source": { "source": "github", "repo": "MrBogomips/harness-maker" },
+      "source": { "source": "url", "url": "https://github.com/MrBogomips/harness-maker.git" },
       "description": "Stand up, assess, and maintain an agentic harness in an existing repo: generate project-specific agent teams and the skills they use, assess how effectively they are used, advise on spec-driven development systems, agent-suited issue trackers and a domain-fitting visual stack, check the machine for the tools a harness needs, and file tool-improvement feedback upstream.",
       "category": "development",
       "tags": ["harness", "agents", "skills", "scaffolding", "orchestration", "multi-agent", "spec-driven-development", "issue-tracker"]
@@ -81,14 +81,14 @@
     },
     {
       "name": "pm-skills",
-      "source": { "source": "github", "repo": "MrBogomips/pm-skills" },
+      "source": { "source": "url", "url": "https://github.com/MrBogomips/pm-skills.git" },
       "description": "Project management skills, optimized for software: small validated registers in the project (configuration, tools, team, capacity, stakeholders, risks, decisions, changes, schedule, budget), status reports, minutes, Scrum events, roadmap, flow metrics, forecasts, release plans, estimates, critical path and earned value, with agents and hooks.",
       "category": "productivity",
       "tags": ["project-management", "scrum", "kanban", "risk", "status-report", "jira", "github"]
     },
     {
       "name": "askstage",
-      "source": { "source": "github", "repo": "MrBogomips/askstage", "ref": "release" },
+      "source": { "source": "url", "url": "https://github.com/MrBogomips/askstage.git", "ref": "release" },
       "description": "Lets the agent ask its questions on a local board in the browser: it writes each question's interface as an HTML page shown in a sandboxed frame and gets the answers back as JSON while it keeps working; the board has a chat with the agent. Needs Node 24.22.1 or later.",
       "category": "productivity",
       "tags": ["questions", "board", "interactive", "browser", "ask", "chat"]

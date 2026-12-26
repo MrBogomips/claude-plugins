@@ -29,12 +29,14 @@ rm -rf "$CLAUDE_CONFIG_DIR"
 
 - **No `version` in an entry.** The version is read from the `plugin.json` in the plugin's own
   repository, so releasing a plugin never requires a change here.
-- **Sources:** `{"source": "github", "repo": "MrBogomips/<repo>"}` for a plugin at a repo root;
+- **Sources:** `{"source": "url", "url": "https://github.com/MrBogomips/<repo>.git"}` for a plugin at a
+  repo root, never the `github` form: Codex reads this marketplace too and skips such an entry;
   `git-subdir` with `url` and `path` for a plugin in a subfolder (e.g. the plugins of
   `MrBogomips/claude-code`). Use `ref`/`sha` only for a temporary test against an unmerged
   branch, and remove it before committing. Standing exception: a plugin whose repository
   publishes its built tree on a release branch is listed with that `ref` (`askstage`:
-  `release`).
+  `release`). An edit that removes the `ref` of `askstage` is refused: its `main` holds no built
+  plugin.
 - **Only installable, public repos.** A GitHub source works only if the repo, as committed,
   holds everything the plugin needs at runtime, and only for users with git access to it.
 - Plugin names must not start with `claude-`, `anthropic-`, `anthropics-`, `cc-plugin-`.
