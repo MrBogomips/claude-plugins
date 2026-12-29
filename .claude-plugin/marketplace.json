@@ -15,9 +15,20 @@
         "source": "url",
         "url": "https://github.com/MrBogomips/skills.git"
       },
-      "description": "General-purpose agent skills in one plugin: a method that takes work from its design to its delivery, session habits (done, pause, handoff), decision interviews, second-editor reviews, research, translation and images, and the tools to write and check skills.",
+      "description": "General-purpose agent skills in one plugin: a method that takes work from its design to its delivery, session habits (done, pause, handoff), decision interviews, and the tools to write and check skills.",
       "category": "productivity",
-      "tags": ["method", "planning", "handoff", "definition-of-done", "agents-md", "skills", "authoring", "readme", "codex", "gemini", "research", "image-generation"]
+      "tags": ["method", "planning", "handoff", "definition-of-done", "agents-md", "skills", "authoring", "readme"]
+    },
+    {
+      "name": "bogostudio",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/MrBogomips/skills.git",
+        "path": "bogostudio"
+      },
+      "description": "Skills for texts, research and images, most of them through other models and agent CLIs: editorial review by a second model, ghost writing, Gemini translation and web research, image generation.",
+      "category": "productivity",
+      "tags": ["editing", "writing", "translation", "research", "image-generation", "gemini", "codex"]
     },
     {
       "name": "artifacts",
