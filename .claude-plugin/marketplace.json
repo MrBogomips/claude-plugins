@@ -10,11 +10,25 @@
   },
   "plugins": [
     {
-      "name": "skills",
-      "source": { "source": "url", "url": "https://github.com/MrBogomips/skills.git" },
-      "description": "General-purpose agent skills: handoff, done, pause, tldr, the AGENTS.md family, Gemini web research, image generation.",
+      "name": "bogoskills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/MrBogomips/skills.git"
+      },
+      "description": "General-purpose agent skills in one plugin: a method that takes work from its design to its delivery, session habits (done, pause, handoff), decision interviews, and the tools to write and check skills.",
       "category": "productivity",
-      "tags": ["handoff", "definition-of-done", "agents-md", "codex", "gemini", "research", "image-generation"]
+      "tags": ["method", "planning", "handoff", "definition-of-done", "agents-md", "skills", "authoring", "readme"]
+    },
+    {
+      "name": "bogostudio",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/MrBogomips/skills.git",
+        "path": "bogostudio"
+      },
+      "description": "Skills for texts, research and images, most of them through other models and agent CLIs: editorial review by a second model, ghost writing, Gemini translation and web research, image generation.",
+      "category": "productivity",
+      "tags": ["editing", "writing", "translation", "research", "image-generation", "gemini", "codex"]
     },
     {
       "name": "artifacts",
@@ -94,13 +108,6 @@
       "tags": ["questions", "board", "interactive", "browser", "ask", "chat"]
     },
     {
-      "name": "skill-maker",
-      "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/skills.git", "path": "skill-maker" },
-      "description": "Opinionated tools for producing quality skills and plugins — first skill: inventories, checks and drafts the public README of a plugin and of each skill it ships against a fixed section contract, with an independent fact reviewer and a final validation script.",
-      "category": "development",
-      "tags": ["skills", "plugins", "readme", "documentation", "validation", "authoring"]
-    },
-    {
       "name": "session-hub",
       "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/agent-orchestration.git", "path": "session-hub" },
       "description": "Coordinates a master session in a hub of repositories and the child sessions it starts and controls, one per repository: master/child mode held by prompt (children follow the master's instructions within their task), messages routed to the master even after a rename, routing of out-of-scope requests, and a record of the children kept outside the hub. Successor of spawn-session.",
@@ -114,5 +121,9 @@
       "category": "development",
       "tags": ["model", "effort", "routing", "subagents", "cost"]
     }
-  ]
+  ],
+  "renames": {
+    "skills": "bogoskills",
+    "skill-maker": "bogoskills"
+  }
 }
