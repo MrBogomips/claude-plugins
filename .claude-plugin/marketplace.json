@@ -17,260 +17,98 @@
       },
       "description": "General-purpose agent skills in one plugin: a method that takes work from its design to its delivery, session habits (done, pause, handoff), decision interviews, second-editor reviews, research, translation and images, and the tools to write and check skills.",
       "category": "productivity",
-      "tags": [
-        "method",
-        "planning",
-        "handoff",
-        "definition-of-done",
-        "agents-md",
-        "skills",
-        "authoring",
-        "readme",
-        "codex",
-        "gemini",
-        "research",
-        "image-generation"
-      ]
+      "tags": ["method", "planning", "handoff", "definition-of-done", "agents-md", "skills", "authoring", "readme", "codex", "gemini", "research", "image-generation"]
     },
     {
       "name": "artifacts",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/MrBogomips/artifacts.git",
-        "path": "plugins/artifacts"
-      },
+      "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/artifacts.git", "path": "plugins/artifacts" },
       "description": "Software engineering and project artifacts as self-contained pages with one shared visual language: entity relationship diagrams, thirteen UML diagram types, an agile planning board, a roadmap whose bars move by hand, a Gantt with the critical path, a risk board and a status report. Each page has a light/dark toggle and replaceable themes, and can be reviewed on an AskStage board.",
       "category": "development",
-      "tags": [
-        "software-engineering",
-        "project-management",
-        "diagram",
-        "uml",
-        "erd",
-        "agile-board",
-        "roadmap",
-        "gantt",
-        "risk-board",
-        "status-report",
-        "theme"
-      ]
+      "tags": ["software-engineering", "project-management", "diagram", "uml", "erd", "agile-board", "roadmap", "gantt", "risk-board", "status-report", "theme"]
     },
     {
       "name": "eng-skills",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/MrBogomips/eng-skills.git",
-        "path": "plugins/eng-skills"
-      },
+      "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/eng-skills.git", "path": "plugins/eng-skills" },
       "description": "Skills and agents for engineering work: technical writing and documentation impact checks, architecture decision records, design of APIs, integrations and persistence, safe migrations, codebase conventions, legacy code, testing strategy, design simplification, domain knowledge, domain-driven design, clean architecture and CI/CD pipelines, with independent reviewer agents.",
       "category": "development",
-      "tags": [
-        "technical-writing",
-        "documentation",
-        "adr",
-        "api-design",
-        "testing",
-        "legacy-code",
-        "ddd",
-        "architecture",
-        "ci-cd",
-        "review"
-      ]
+      "tags": ["technical-writing", "documentation", "adr", "api-design", "testing", "legacy-code", "ddd", "architecture", "ci-cd", "review"]
     },
     {
       "name": "filierai",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/MrBogomips/filierai.git"
-      },
+      "source": { "source": "url", "url": "https://github.com/MrBogomips/filierai.git" },
       "description": "Designs and maintains the engineering harness of a software project: the plugin that sets up and keeps up to date the skills, agents and checks a project works with. Depends on eng-skills.",
       "category": "development",
-      "tags": [
-        "harness",
-        "engineering",
-        "agents",
-        "skills",
-        "architecture"
-      ]
+      "tags": ["harness", "engineering", "agents", "skills", "architecture"]
     },
     {
       "name": "sec-skills",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/MrBogomips/eng-skills.git",
-        "path": "plugins/sec-skills"
-      },
+      "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/eng-skills.git", "path": "plugins/sec-skills" },
       "description": "Skills and a reviewer agent for technical security decisions: access control, data protection, threat modeling, supply chain.",
       "category": "development",
-      "tags": [
-        "security",
-        "access-control",
-        "data-protection",
-        "threat-modeling",
-        "supply-chain"
-      ]
+      "tags": ["security", "access-control", "data-protection", "threat-modeling", "supply-chain"]
     },
     {
       "name": "ops-skills",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/MrBogomips/eng-skills.git",
-        "path": "plugins/ops-skills"
-      },
+      "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/eng-skills.git", "path": "plugins/ops-skills" },
       "description": "Skills and a reviewer agent for platform and operations work: delivery pipelines and branches, observability, environments, resilience, release rollout, incident readiness, performance.",
       "category": "development",
-      "tags": [
-        "operations",
-        "platform",
-        "pipelines",
-        "observability",
-        "resilience",
-        "rollout",
-        "incidents",
-        "performance"
-      ]
+      "tags": ["operations", "platform", "pipelines", "observability", "resilience", "rollout", "incidents", "performance"]
     },
     {
       "name": "ui-skills",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/MrBogomips/eng-skills.git",
-        "path": "plugins/ui-skills"
-      },
+      "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/eng-skills.git", "path": "plugins/ui-skills" },
       "description": "Skills and a reviewer agent for the frontend flow: design tokens, UI kit, features, prototypes and checks, on React, TypeScript, Storybook and Playwright.",
       "category": "development",
-      "tags": [
-        "frontend",
-        "design-tokens",
-        "storybook",
-        "ui-kit",
-        "accessibility"
-      ]
+      "tags": ["frontend", "design-tokens", "storybook", "ui-kit", "accessibility"]
     },
     {
       "name": "harness-maker",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/MrBogomips/harness-maker.git"
-      },
+      "source": { "source": "url", "url": "https://github.com/MrBogomips/harness-maker.git" },
       "description": "Stand up, assess, and maintain an agentic harness in an existing repo: generate project-specific agent teams and the skills they use, assess how effectively they are used, advise on spec-driven development systems, agent-suited issue trackers and a domain-fitting visual stack, check the machine for the tools a harness needs, and file tool-improvement feedback upstream.",
       "category": "development",
-      "tags": [
-        "harness",
-        "agents",
-        "skills",
-        "scaffolding",
-        "orchestration",
-        "multi-agent",
-        "spec-driven-development",
-        "issue-tracker"
-      ]
+      "tags": ["harness", "agents", "skills", "scaffolding", "orchestration", "multi-agent", "spec-driven-development", "issue-tracker"]
     },
     {
       "name": "kaizen",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/MrBogomips/skills.git",
-        "path": "kaizen"
-      },
+      "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/skills.git", "path": "kaizen" },
       "description": "Session retrospective — links the errors, reworks and ambiguities of a session to the skills, rules, CLAUDE.md, memory, hooks and settings behind them, and applies only explicitly authorized, reviewed fixes to the project's own files.",
       "category": "development",
-      "tags": [
-        "kaizen",
-        "retrospective",
-        "improvement",
-        "skills",
-        "claude-md",
-        "hooks"
-      ]
+      "tags": ["kaizen", "retrospective", "improvement", "skills", "claude-md", "hooks"]
     },
     {
       "name": "personal-voice",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/MrBogomips/skills.git",
-        "path": "personal-voice"
-      },
+      "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/skills.git", "path": "personal-voice" },
       "description": "Personal writing voice — writes documents, emails and messages in the author's tone and lexicon, learns from the author's revisions and own texts, and maintains the profile only with per-item approval.",
       "category": "productivity",
-      "tags": [
-        "writing",
-        "voice",
-        "tone",
-        "style",
-        "lexicon",
-        "personalization"
-      ]
+      "tags": ["writing", "voice", "tone", "style", "lexicon", "personalization"]
     },
     {
       "name": "pm-skills",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/MrBogomips/pm-skills.git"
-      },
+      "source": { "source": "url", "url": "https://github.com/MrBogomips/pm-skills.git" },
       "description": "Project management skills, optimized for software: small validated registers in the project (configuration, tools, team, capacity, stakeholders, risks, decisions, changes, schedule, budget), status reports, minutes, Scrum events, roadmap, flow metrics, forecasts, release plans, estimates, critical path and earned value, with agents and hooks.",
       "category": "productivity",
-      "tags": [
-        "project-management",
-        "scrum",
-        "kanban",
-        "risk",
-        "status-report",
-        "jira",
-        "github"
-      ]
+      "tags": ["project-management", "scrum", "kanban", "risk", "status-report", "jira", "github"]
     },
     {
       "name": "askstage",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/MrBogomips/askstage.git",
-        "ref": "release"
-      },
+      "source": { "source": "url", "url": "https://github.com/MrBogomips/askstage.git", "ref": "release" },
       "description": "Lets the agent ask its questions on a local board in the browser: it writes each question's interface as an HTML page shown in a sandboxed frame and gets the answers back as JSON while it keeps working; the board has a chat with the agent. Needs Node 24.22.1 or later.",
       "category": "productivity",
-      "tags": [
-        "questions",
-        "board",
-        "interactive",
-        "browser",
-        "ask",
-        "chat"
-      ]
+      "tags": ["questions", "board", "interactive", "browser", "ask", "chat"]
     },
     {
       "name": "session-hub",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/MrBogomips/agent-orchestration.git",
-        "path": "session-hub"
-      },
+      "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/agent-orchestration.git", "path": "session-hub" },
       "description": "Coordinates a master session in a hub of repositories and the child sessions it starts and controls, one per repository: master/child mode held by prompt (children follow the master's instructions within their task), messages routed to the master even after a rename, routing of out-of-scope requests, and a record of the children kept outside the hub. Successor of spawn-session.",
       "category": "development",
-      "tags": [
-        "sessions",
-        "orchestration",
-        "multi-repo",
-        "hub",
-        "scope"
-      ]
+      "tags": ["sessions", "orchestration", "multi-repo", "hub", "scope"]
     },
     {
       "name": "model-router",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/MrBogomips/agent-orchestration.git",
-        "path": "model-router"
-      },
+      "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/agent-orchestration.git", "path": "model-router" },
       "description": "Picks the model and the effort level for sessions and subagents with one written grid, task-class tags and project defaults; measuring and adapting are planned for later releases.",
       "category": "development",
-      "tags": [
-        "model",
-        "effort",
-        "routing",
-        "subagents",
-        "cost"
-      ]
+      "tags": ["model", "effort", "routing", "subagents", "cost"]
     }
   ],
   "renames": {
