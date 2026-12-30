@@ -68,7 +68,7 @@
     {
       "name": "ui-skills",
       "source": { "source": "git-subdir", "url": "https://github.com/MrBogomips/eng-skills.git", "path": "plugins/ui-skills" },
-      "description": "Skills and a reviewer agent for the frontend flow: design tokens, UI kit, features, prototypes and checks, on React, TypeScript, Storybook and Playwright.",
+      "description": "Skills and a reviewer agent for the frontend flow: design tokens, UI kit, features, mockups to approve, prototypes and checks, on React, TypeScript, Storybook and Playwright.",
       "category": "development",
       "tags": ["frontend", "design-tokens", "storybook", "ui-kit", "accessibility"]
     },
